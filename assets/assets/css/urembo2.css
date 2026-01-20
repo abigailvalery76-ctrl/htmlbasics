@@ -1,0 +1,50 @@
+.fruits{
+    background-color: crimson;
+    border: 2px solid black;
+    text-align: center;
+    padding: 15px;
+    margin: 15px;
+    color: aqua;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 25px;
+}
+.car{
+    background-color: teal;
+    border: 2px solid black;
+    text-align: center;
+    padding: 15px;
+    margin: 15px;
+    color: aqua;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 25px;
+}
+.clubs{
+    background-color: red;
+    border: 2px solid black;
+    text-align: center;
+    padding: 15px;
+    margin: 15px;
+    color: black;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 25px;
+}
+.subjects{
+    background-color: blue;
+    border: 2px solid black;
+    text-align: center;
+    padding: 15px;
+    margin: 15px;
+    color: white;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 25px;
+}
+#computer{
+    background-color: blueviolet;
+    border: 2px solid black;
+    text-align: center;
+    padding: 15px;
+    margin: 15px;
+    color: brown;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 25px;
+}
